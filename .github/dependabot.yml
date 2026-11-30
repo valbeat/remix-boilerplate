@@ -9,6 +9,12 @@ updates:
     directory: "/" # Location of package manifests
     schedule:
       interval: "daily"
+    ignore:
+      # Runtime is Node 22.x (engines / volta). @types/node major versions
+      # (currently 26) follow Node major lines and should not be applied here.
+      - dependency-name: "@types/node"
+        update-types:
+          - "version-update:semver-major"
     groups:
       remix:
         applies-to: version-updates
