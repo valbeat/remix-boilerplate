@@ -18,8 +18,8 @@ importers:
         specifier: ^2.17.5
         version: 2.17.5(typescript@5.9.3)
       isbot:
-        specifier: ^5.2.8
-        version: 5.2.8
+        specifier: ^5.2.10
+        version: 5.2.10
       react:
         specifier: ^18.3.1
         version: 18.3.1
@@ -2644,8 +2644,8 @@ packages:
   isarray@1.0.0:
     resolution: {integrity: sha512-VLghIWNM6ELQzo7zwmcg0NmTVyWKYjvIeM83yjp0wRDTmUnrM678fQbcKBo6n2CJEF0szoG//ytg+TKla89ALQ==}
 
-  isbot@5.2.8:
-    resolution: {integrity: sha512-OxkunC2Zmya5ekzp7kfIw+R33Nr7FZYkOrflPJpstgqUoW4ASZzN8fZnaWlEoW08w0rVq31NApzVugmEsZjVpA==}
+  isbot@5.2.10:
+    resolution: {integrity: sha512-G18wm+mqNVou0gJWI3C0pZpQgthPB76+kD/JufOnM6HuZQztf89su8ntHxEFEAaWspw0YEhZy4kdv6VPWgYvnQ==}
     engines: {node: '>=18'}
 
   isexe@2.0.0:
@@ -6625,7 +6625,7 @@ snapshots:
 
   isarray@1.0.0: {}
 
-  isbot@5.2.8: {}
+  isbot@5.2.10: {}
 
   isexe@2.0.0: {}
 
